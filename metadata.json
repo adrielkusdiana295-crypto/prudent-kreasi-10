@@ -1,0 +1,6 @@
+{
+  "name": "PRUDENT KREASI 10",
+  "description": "Portal Komunitas Kreatif & Kolaboratif PruMedia / KG-PCC_10 — Beranda, Direktori Anggota, Struktur Organisasi, Agenda Kegiatan, Dokumentasi Galeri, dan Arsip Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
